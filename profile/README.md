@@ -16,8 +16,8 @@
 | Repo | What's inside |
 |---|---|
 | [Nexlevr](https://github.com/Nexlevr/Nexlevr) | Start here. What we do, how the internship works and the FAQ |
-| [Internship-Tasks](https://github.com/Nexlevr/Internship-Tasks) | Tasks for 81 courses (44 New Era, 37 Traditional) and guides for school students |
-| [NexLevr-Internship-Tasks-PDF](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF) | The same tasks and guides as 101 PDFs |
+| [Internship-Tasks](https://github.com/Nexlevr/Internship-Tasks) | Tasks for 81 courses (44 New Era, 37 Traditional) and AI guides for school students |
+| [NexLevr-Internship-Tasks-PDF](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF) | The same tasks and guides as 96 PDFs |
 | [Internship-Task-Hub](https://github.com/Nexlevr/Internship-Task-Hub) | [One searchable page](https://nexlevr.github.io/Internship-Task-Hub/) for every course |
 | [Intern-Directory](https://github.com/Nexlevr/Intern-Directory) | The official list of interns and their IDs |
 | [AI-Digital-Marketing](https://github.com/Nexlevr/AI-Digital-Marketing) | Marketing tasks that use AI and our brand art |
