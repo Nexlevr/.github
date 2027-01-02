@@ -52,6 +52,7 @@ Guides and tools for people who want AI to do real work.
 Walk around our world, or take the robot home.
 
 <p align="center">
+<a href="https://nexlevr-studio.vercel.app"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/nexlevr-studio.webp" width="270" alt="Nexlevr Studio: Our photography studio"></a>
 <a href="https://github.com/Nexlevr/Nexlevr"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/start-here.webp" width="270" alt="Start here: What Nexlevr does"></a>
 <a href="https://github.com/Nexlevr/Nexlevr-3D-Website"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/3d-website.webp" width="270" alt="3D website: Walk through our desk"></a>
 <a href="https://github.com/Nexlevr/Nexlevr-Assets"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/brand-art.webp" width="270" alt="Brand art: Stickers, banners, colours"></a>

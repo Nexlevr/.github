@@ -239,6 +239,14 @@
       "sheet_only": true
     },
     {
+      "title": "Nexlevr Studio",
+      "what": "Our photography studio",
+      "sticker": "98-robot-photographer",
+      "section": "play",
+      "link": "https://nexlevr-studio.vercel.app",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/nexlevr-studio.webp"
+    },
+    {
       "repo": "Nexlevr/Nexlevr",
       "title": "Start here",
       "what": "What Nexlevr does",
