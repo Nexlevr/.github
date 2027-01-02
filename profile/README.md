@@ -2,65 +2,51 @@
 
 <h1 align="center"><a href="https://nexlevr.janeeshp.com"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/everything-nexlevr.webp" alt="Everything Nexlevr: every repo on one page" width="100%"></a></h1>
 
-<p align="center">Nexlevr is a digital marketing, design and AI strategy studio founded by Janeesh P.<br>We help businesses grow, and run a free remote internship for students.</p>
+<p align="center">Nexlevr is a marketing and AI growth studio founded by Janeesh P.<br>We help businesses grow with marketing, design and AI.</p>
 
-<p align="center"><a href="https://nexlevr.janeeshp.com"><strong>Main website</strong></a> &nbsp;|&nbsp; <a href="https://nexproof.janeeshp.com"><strong>Courses and tasks on NexProof</strong></a> &nbsp;|&nbsp; <a href="https://nexlevr.github.io/Nexlevr/repos/"><strong>Master sheet</strong></a></p>
+<p align="center"><a href="https://nexlevr.janeeshp.com"><strong>Main website</strong></a> &nbsp;|&nbsp; <a href="https://jaas.janeeshp.com"><strong>JAAS films</strong></a> &nbsp;|&nbsp; <a href="https://nexproof.janeeshp.com"><strong>Education on NexProof</strong></a> &nbsp;|&nbsp; <a href="https://nexlevr.github.io/Nexlevr/repos/"><strong>Master sheet</strong></a></p>
 
-<p align="center"><a href="#learn"><strong>Learn</strong></a> &nbsp;|&nbsp; <a href="#build"><strong>Build</strong></a> &nbsp;|&nbsp; <a href="#play"><strong>Play</strong></a> &nbsp;|&nbsp; <a href="#open-source"><strong>Open source</strong></a> &nbsp;|&nbsp; <a href="#talk"><strong>Talk to us</strong></a></p>
+<p align="center"><a href="#play"><strong>Blast</strong></a> &nbsp;|&nbsp; <a href="#build"><strong>Build</strong></a> &nbsp;|&nbsp; <a href="#open-source"><strong>Open source</strong></a> &nbsp;|&nbsp; <a href="#learn"><strong>Education</strong></a> &nbsp;|&nbsp; <a href="#talk"><strong>Talk to us</strong></a></p>
 
 <p align="center">
-<a href="https://nexproof.janeeshp.com/#apply"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/apply.webp" width="270" alt="Apply for the free internship on NexProof"></a>
-<a href="https://nexlevr.janeeshp.com/proof"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/certificate.webp" width="270" alt="Check a certificate"></a>
 <a href="https://cal.com/janeesh"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/call.webp" width="270" alt="Book a call about a business project"></a>
+<a href="https://nexlevr.github.io/Nexlevr/#videos"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/videos.webp" width="270" alt="Watch AI Shorts by Janeesh"></a>
+<a href="https://nexlevr.github.io/Nexlevr/#blast"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/live.webp" width="270" alt="Open the CRM, the 3D pages and more"></a>
 </p>
 
 <p align="center"><a href="https://nexlevr.github.io/Nexlevr/repos/"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-sheet.webp" alt="Search the master sheet" width="100%"></a></p>
 
-<a name="learn"></a>
-
-<h2 align="center"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-learn.webp" alt="Learn and intern" width="100%"></h2>
-
-Pick a course on [NexProof](https://nexproof.janeeshp.com), build something real and show your work. School students can start with AI.
-
-<p align="center">
-<a href="https://github.com/Nexlevr/Internship-Task-Hub"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/task-hub.webp" width="270" alt="Task Hub: Find your course"></a>
-<a href="https://github.com/Nexlevr/Internship-Tasks"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/internship-tasks.webp" width="270" alt="All tasks: Real work, step by step"></a>
-<a href="https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/pdf-library.webp" width="270" alt="PDF library: Download or print"></a>
-<a href="https://nexlevr.github.io/Internship-Task-Hub/#class-6-to-9"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/work-with-ai.webp" width="270" alt="School AI: Guides for Class 6 to 12"></a>
-<a href="https://github.com/Nexlevr/AI-Digital-Marketing"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/ai-marketing.webp" width="270" alt="AI marketing: Tasks with our brand art"></a>
-<a href="https://github.com/Nexlevr/Intern-Directory"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/intern-directory.webp" width="270" alt="Intern list: Every intern and their ID"></a>
-</p>
-
-<p align="center"><strong>Try it live:</strong> <a href="https://nexlevr.github.io/Internship-Task-Hub/">Task Hub</a></p>
-
-<a name="build"></a>
-
-<h2 align="center"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-build.webp" alt="Build and automate" width="100%"></h2>
-
-Guides and tools for people who want AI to do real work.
-
-<p align="center">
-<a href="https://github.com/Nexlevr/free-ai-agent-resources"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/free-ai-tools.webp" width="270" alt="Free AI tools: APIs and agent kits"></a>
-<a href="https://github.com/Nexlevr/whatsapp-automation-resources"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/whatsapp-automation.webp" width="270" alt="WhatsApp: Automation for small shops"></a>
-<a href="https://github.com/Nexlevr/Nexlevr/blob/main/SKILL-STACK.md"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/skill-stack.webp" width="270" alt="Skill Stack: Open-source tools we love"></a>
-</p>
-
 <a name="play"></a>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-play.webp" alt="Play and create" width="100%"></h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-play.webp" alt="Blast" width="100%"></h2>
 
-Walk around our world, or take the robot home.
+Things we built that are running right now. Open them and press every button.
 
 <p align="center">
-<a href="https://nexlevr.github.io/Nexlevr/studio/"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/nexlevr-studio.webp" width="270" alt="Nexlevr Studio: Our photography studio"></a>
+<a href="https://jaas.janeeshp.com"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/jaas.webp" width="270" alt="JAAS: AI films for brands"></a>
+<a href="https://nexlevr.github.io/Nexlevr/#videos"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/videos.webp" width="270" alt="Videos: AI Shorts by Janeesh"></a>
+<a href="https://nexlevrcrm.vercel.app/demo"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/crm.webp" width="270" alt="Nexlevr CRM: Try it for your kind of business"></a>
 <a href="https://github.com/Nexlevr/Nexlevr"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/start-here.webp" width="270" alt="Start here: What Nexlevr does"></a>
 <a href="https://github.com/Nexlevr/Nexlevr-3D-Website"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/3d-website.webp" width="270" alt="3D website: Walk through our desk"></a>
+<a href="https://nexlevr.github.io/Nexlevr/studio/"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/nexlevr-studio.webp" width="270" alt="Nexlevr Studio: Our photography studio"></a>
 <a href="https://github.com/Nexlevr/Nexlevr-Assets"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/brand-art.webp" width="270" alt="Brand art: Stickers, banners, colours"></a>
 <a href="https://github.com/janeeshgithub"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/founder.webp" width="270" alt="The founder: Meet Janeesh Pemmasani"></a>
 <a href="https://github.com/janeeshgithub/janeesh-nexlevr"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/janeesh-3d.webp" width="270" alt="Janeesh in 3D: The personal 3D site"></a>
 </p>
 
 <p align="center"><strong>Try it live:</strong> <a href="https://nexlevr.github.io/Nexlevr/">Start here</a> &nbsp;·&nbsp; <a href="https://nexlevr.github.io/Nexlevr-3D-Website/">3D website</a> &nbsp;·&nbsp; <a href="https://www.janeeshp.com">The founder</a> &nbsp;·&nbsp; <a href="https://janeeshgithub.github.io/janeesh-nexlevr/">Janeesh in 3D</a></p>
+
+<a name="build"></a>
+
+<h2 align="center"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-build.webp" alt="Build and automate" width="100%"></h2>
+
+Guides and tools for businesses that want AI to do real work.
+
+<p align="center">
+<a href="https://github.com/Nexlevr/free-ai-agent-resources"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/free-ai-tools.webp" width="270" alt="Free AI tools: APIs and agent kits"></a>
+<a href="https://github.com/Nexlevr/whatsapp-automation-resources"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/whatsapp-automation.webp" width="270" alt="WhatsApp: Automation for small shops"></a>
+<a href="https://github.com/Nexlevr/Nexlevr/blob/main/SKILL-STACK.md"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/skill-stack.webp" width="270" alt="Skill Stack: Open-source tools we love"></a>
+</p>
 
 <a name="open-source"></a>
 
@@ -160,11 +146,27 @@ Great projects by other people that we recommend. These are copies (forks), and 
 
 </details>
 
+<a name="learn"></a>
+
+<h2 align="center"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-learn.webp" alt="Education" width="100%"></h2>
+
+Here to learn? Courses, tasks and certificates live on [NexProof](https://nexproof.janeeshp.com). School students can start with AI.
+
+<p align="center">
+<a href="https://github.com/Nexlevr/Internship-Task-Hub"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/task-hub.webp" width="270" alt="Task Hub: Find your course"></a>
+<a href="https://github.com/Nexlevr/Internship-Tasks"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/internship-tasks.webp" width="270" alt="All tasks: Real work, step by step"></a>
+<a href="https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/pdf-library.webp" width="270" alt="PDF library: Download or print"></a>
+<a href="https://nexlevr.github.io/Internship-Task-Hub/#class-6-to-9"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/work-with-ai.webp" width="270" alt="School AI: Guides for Class 6 to 12"></a>
+<a href="https://github.com/Nexlevr/AI-Digital-Marketing"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/ai-marketing.webp" width="270" alt="AI marketing: Tasks with our brand art"></a>
+<a href="https://github.com/Nexlevr/Intern-Directory"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/intern-directory.webp" width="270" alt="Intern list: Every intern and their ID"></a>
+</p>
+
+<p align="center"><strong>Try it live:</strong> <a href="https://nexlevr.github.io/Internship-Task-Hub/">Task Hub</a></p>
+
 <a name="talk"></a>
 
 <h2 align="center"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-talk.webp" alt="Talk to us" width="100%"></h2>
 
 - **Businesses:** [book a call](https://cal.com/janeesh), message us on [WhatsApp](https://wa.me/917603914829?text=Hi%20NexLevr) or email nexlevr@janeeshp.com
-- **Students:** read the [FAQ](https://nexlevr.janeeshp.com/faq) or email nexlevrverify@gmail.com
-- **Finished a task?** Submit it on [NexProof](https://nexproof.janeeshp.com/)
-- **Follow us:** [LinkedIn](https://www.linkedin.com/company/103313540/) and [Instagram](https://www.instagram.com/nexlevr/)
+- **Students:** everything is on [NexProof](https://nexproof.janeeshp.com/). You can also read the [FAQ](https://nexlevr.janeeshp.com/faq), [check a certificate](https://nexlevr.janeeshp.com/proof) or email nexlevrverify@gmail.com
+- **Follow us:** [LinkedIn](https://www.linkedin.com/company/103313540/), [Instagram](https://www.instagram.com/nexlevr/) and [YouTube](https://www.youtube.com/@janeeshpemmasani)

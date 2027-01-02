@@ -19,31 +19,30 @@
     "sheet": "https://nexlevr.github.io/Nexlevr/repos/",
     "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/",
     "intro": [
-      "Nexlevr is a digital marketing, design and AI strategy studio founded by Janeesh P.",
-      "We help businesses grow, and run a free remote internship for students."
+      "Nexlevr is a marketing and AI growth studio founded by Janeesh P.",
+      "We help businesses grow with marketing, design and AI."
     ],
     "buttons": [
-      {
-        "card": "apply",
-        "link": "https://nexproof.janeeshp.com/#apply",
-        "alt": "Apply for the free internship on NexProof"
-      },
-      {
-        "card": "certificate",
-        "link": "https://nexlevr.janeeshp.com/proof",
-        "alt": "Check a certificate"
-      },
       {
         "card": "call",
         "link": "https://cal.com/janeesh",
         "alt": "Book a call about a business project"
+      },
+      {
+        "card": "videos",
+        "link": "https://nexlevr.github.io/Nexlevr/#videos",
+        "alt": "Watch AI Shorts by Janeesh"
+      },
+      {
+        "card": "live",
+        "link": "https://nexlevr.github.io/Nexlevr/#blast",
+        "alt": "Open the CRM, the 3D pages and more"
       }
     ],
     "talk": [
       "**Businesses:** [book a call](https://cal.com/janeesh), message us on [WhatsApp](https://wa.me/917603914829?text=Hi%20NexLevr) or email nexlevr@janeeshp.com",
-      "**Students:** read the [FAQ](https://nexlevr.janeeshp.com/faq) or email nexlevrverify@gmail.com",
-      "**Finished a task?** Submit it on [NexProof](https://nexproof.janeeshp.com/)",
-      "**Follow us:** [LinkedIn](https://www.linkedin.com/company/103313540/) and [Instagram](https://www.instagram.com/nexlevr/)"
+      "**Students:** everything is on [NexProof](https://nexproof.janeeshp.com/). You can also read the [FAQ](https://nexlevr.janeeshp.com/faq), [check a certificate](https://nexlevr.janeeshp.com/proof) or email nexlevrverify@gmail.com",
+      "**Follow us:** [LinkedIn](https://www.linkedin.com/company/103313540/), [Instagram](https://www.instagram.com/nexlevr/) and [YouTube](https://www.youtube.com/@janeeshpemmasani)"
     ],
     "proof": "https://nexproof.janeeshp.com",
     "places": [
@@ -52,7 +51,11 @@
         "link": "https://nexlevr.janeeshp.com"
       },
       {
-        "text": "Courses and tasks on NexProof",
+        "text": "JAAS films",
+        "link": "https://jaas.janeeshp.com"
+      },
+      {
+        "text": "Education on NexProof",
         "link": "https://nexproof.janeeshp.com"
       },
       {
@@ -69,22 +72,16 @@
       "intro": "Fresh from Nexlevr."
     },
     {
-      "id": "learn",
-      "nav": "Learn",
-      "title": "Learn and intern",
-      "intro": "Pick a course on [NexProof](https://nexproof.janeeshp.com), build something real and show your work. School students can start with AI."
+      "id": "play",
+      "nav": "Blast",
+      "title": "Blast",
+      "intro": "Things we built that are running right now. Open them and press every button."
     },
     {
       "id": "build",
       "nav": "Build",
       "title": "Build and automate",
-      "intro": "Guides and tools for people who want AI to do real work."
-    },
-    {
-      "id": "play",
-      "nav": "Play",
-      "title": "Play and create",
-      "intro": "Walk around our world, or take the robot home."
+      "intro": "Guides and tools for businesses that want AI to do real work."
     },
     {
       "id": "open-source",
@@ -109,6 +106,12 @@
           "title": "More picks"
         }
       ]
+    },
+    {
+      "id": "learn",
+      "nav": "Education",
+      "title": "Education",
+      "intro": "Here to learn? Courses, tasks and certificates live on [NexProof](https://nexproof.janeeshp.com). School students can start with AI."
     }
   ],
   "stickers": [
@@ -239,12 +242,28 @@
       "sheet_only": true
     },
     {
-      "title": "Nexlevr Studio",
-      "what": "Our photography studio",
-      "sticker": "98-robot-photographer",
+      "title": "JAAS",
+      "what": "AI films for brands",
+      "sticker": "42-jaas-janeesh-as-a-service",
       "section": "play",
-      "link": "https://nexlevr.github.io/Nexlevr/studio/",
-      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/nexlevr-studio.webp"
+      "link": "https://jaas.janeeshp.com",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/jaas.webp"
+    },
+    {
+      "title": "Videos",
+      "what": "AI Shorts by Janeesh",
+      "sticker": "11-film-ultimate-nexlevr",
+      "section": "play",
+      "link": "https://nexlevr.github.io/Nexlevr/#videos",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/videos.webp"
+    },
+    {
+      "title": "Nexlevr CRM",
+      "what": "Try it for your kind of business",
+      "sticker": "21-laptop",
+      "section": "play",
+      "link": "https://nexlevrcrm.vercel.app/demo",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/crm.webp"
     },
     {
       "repo": "Nexlevr/Nexlevr",
@@ -267,6 +286,14 @@
       "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/3d-website.webp",
       "live": "https://nexlevr.github.io/Nexlevr-3D-Website/",
       "id": 1515052205
+    },
+    {
+      "title": "Nexlevr Studio",
+      "what": "Our photography studio",
+      "sticker": "98-robot-photographer",
+      "section": "play",
+      "link": "https://nexlevr.github.io/Nexlevr/studio/",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/nexlevr-studio.webp"
     },
     {
       "repo": "Nexlevr/Nexlevr-Assets",
