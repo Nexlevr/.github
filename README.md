@@ -3,6 +3,6 @@
 This repo holds the **master sheet**: one list of every public Nexlevr repo.
 
 - **See it:** the [hosted master sheet](https://nexlevr.github.io/Nexlevr/repos/) or [github.com/Nexlevr](https://github.com/Nexlevr)
-- **Add a repo:** follow [the rule](CONTRIBUTING.md). New repos are found every hour
+- **Add a repo:** follow [the rule](CONTRIBUTING.md). New repos are found by themselves, and every commit is checked
 - **Change a card:** edit [repos.json](repos.json)
 - **AI agents:** read [AGENTS.md](AGENTS.md)

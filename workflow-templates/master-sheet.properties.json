@@ -1,0 +1,8 @@
+{
+  "name": "Nexlevr master sheet",
+  "description": "Checks that this repo is in the Nexlevr master sheet and links to everything. Every Nexlevr repo needs it.",
+  "iconName": "octicon link",
+  "categories": [
+    "Automation"
+  ]
+}

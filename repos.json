@@ -25,18 +25,18 @@
     "buttons": [
       {
         "card": "apply",
-        "link": "https://forms.gle/HyfprducMprNCnbH9",
-        "alt": "Apply for the free internship"
-      },
-      {
-        "card": "call",
-        "link": "https://cal.com/janeesh",
-        "alt": "Book a call about a business project"
+        "link": "https://nexproof.janeeshp.com/#apply",
+        "alt": "Apply for the free internship on NexProof"
       },
       {
         "card": "certificate",
         "link": "https://nexlevr.janeeshp.com/proof",
         "alt": "Check a certificate"
+      },
+      {
+        "card": "call",
+        "link": "https://cal.com/janeesh",
+        "alt": "Book a call about a business project"
       }
     ],
     "talk": [
@@ -44,6 +44,21 @@
       "**Students:** read the [FAQ](https://nexlevr.janeeshp.com/faq) or email nexlevrverify@gmail.com",
       "**Finished a task?** Submit it on [NexProof](https://nexproof.janeeshp.com/)",
       "**Follow us:** [LinkedIn](https://www.linkedin.com/company/103313540/) and [Instagram](https://www.instagram.com/nexlevr/)"
+    ],
+    "proof": "https://nexproof.janeeshp.com",
+    "places": [
+      {
+        "text": "Main website",
+        "link": "https://nexlevr.janeeshp.com"
+      },
+      {
+        "text": "Courses and tasks on NexProof",
+        "link": "https://nexproof.janeeshp.com"
+      },
+      {
+        "text": "Master sheet",
+        "link": "https://nexlevr.github.io/Nexlevr/repos/"
+      }
     ]
   },
   "sections": [
@@ -57,7 +72,7 @@
       "id": "learn",
       "nav": "Learn",
       "title": "Learn and intern",
-      "intro": "Pick a course, build something real and show your work. School students can start with AI."
+      "intro": "Pick a course on [NexProof](https://nexproof.janeeshp.com), build something real and show your work. School students can start with AI."
     },
     {
       "id": "build",
@@ -97,7 +112,6 @@
     }
   ],
   "stickers": [
-    "06-robot-standing",
     "72-robot-love",
     "27-tiger",
     "66-janeesh-cool",
@@ -121,6 +135,14 @@
     "37-vera-level-tamil"
   ],
   "items": [
+    {
+      "title": "NexProof",
+      "what": "Apply and submit your work",
+      "sticker": "06-robot-standing",
+      "section": "learn",
+      "link": "https://nexproof.janeeshp.com",
+      "sheet_only": true
+    },
     {
       "repo": "Nexlevr/Internship-Task-Hub",
       "title": "Task Hub",
@@ -207,6 +229,14 @@
       "section": "build",
       "link": "https://github.com/Nexlevr/Nexlevr/blob/main/SKILL-STACK.md",
       "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/skill-stack.webp"
+    },
+    {
+      "title": "Nexlevr website",
+      "what": "Our services, our work and how to reach us",
+      "sticker": "36-nexlevr-logo",
+      "section": "play",
+      "link": "https://nexlevr.janeeshp.com",
+      "sheet_only": true
     },
     {
       "repo": "Nexlevr/Nexlevr",

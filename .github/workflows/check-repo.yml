@@ -1,0 +1,21 @@
+name: Check a repo
+
+# Used by every Nexlevr repo through its own master-sheet.yml. Change it here and it changes everywhere.
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: In the master sheet
+    if: ${{ !github.event.repository.fork }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check the rule, the links and the master sheet
+        run: curl -fsSL --retry 3 https://raw.githubusercontent.com/Nexlevr/.github/main/scripts/connect.py | python3 - --check

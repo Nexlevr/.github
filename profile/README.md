@@ -4,12 +4,14 @@
 
 <p align="center">Nexlevr is a digital marketing, design and AI strategy studio founded by Janeesh P.<br>We help businesses grow, and run a free remote internship for students.</p>
 
+<p align="center"><a href="https://nexlevr.janeeshp.com"><strong>Main website</strong></a> &nbsp;|&nbsp; <a href="https://nexproof.janeeshp.com"><strong>Courses and tasks on NexProof</strong></a> &nbsp;|&nbsp; <a href="https://nexlevr.github.io/Nexlevr/repos/"><strong>Master sheet</strong></a></p>
+
 <p align="center"><a href="#learn"><strong>Learn</strong></a> &nbsp;|&nbsp; <a href="#build"><strong>Build</strong></a> &nbsp;|&nbsp; <a href="#play"><strong>Play</strong></a> &nbsp;|&nbsp; <a href="#open-source"><strong>Open source</strong></a> &nbsp;|&nbsp; <a href="#talk"><strong>Talk to us</strong></a></p>
 
 <p align="center">
-<a href="https://forms.gle/HyfprducMprNCnbH9"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/apply.webp" width="270" alt="Apply for the free internship"></a>
-<a href="https://cal.com/janeesh"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/call.webp" width="270" alt="Book a call about a business project"></a>
+<a href="https://nexproof.janeeshp.com/#apply"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/apply.webp" width="270" alt="Apply for the free internship on NexProof"></a>
 <a href="https://nexlevr.janeeshp.com/proof"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/certificate.webp" width="270" alt="Check a certificate"></a>
+<a href="https://cal.com/janeesh"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/call.webp" width="270" alt="Book a call about a business project"></a>
 </p>
 
 <p align="center"><a href="https://nexlevr.github.io/Nexlevr/repos/"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-sheet.webp" alt="Search the master sheet" width="100%"></a></p>
@@ -18,7 +20,7 @@
 
 <h2 align="center"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-learn.webp" alt="Learn and intern" width="100%"></h2>
 
-Pick a course, build something real and show your work. School students can start with AI.
+Pick a course on [NexProof](https://nexproof.janeeshp.com), build something real and show your work. School students can start with AI.
 
 <p align="center">
 <a href="https://github.com/Nexlevr/Internship-Task-Hub"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/task-hub.webp" width="270" alt="Task Hub: Find your course"></a>
