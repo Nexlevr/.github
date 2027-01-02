@@ -1,9 +1,10 @@
 name: Update the master sheet
 
 # Finds public repos that are not in repos.json, adds them and rebuilds the page.
+# Then keeps one issue that lists the repos that are not connected yet.
 on:
   schedule:
-    - cron: "23 * * * *"
+    - cron: "11,41 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -11,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: master-sheet
@@ -34,3 +36,7 @@ jobs:
           git commit -m "Update the master sheet"
           git pull --rebase
           git push
+      - name: List repos that are not connected
+        run: python3 scripts/remind.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
