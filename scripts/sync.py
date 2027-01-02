@@ -109,7 +109,13 @@ def update(sheet, live, parent):
         row["id"] = r["id"]
         keep_fresh(row, r, {s["id"] for s in sheet["sections"]})
     for r in sorted(live, key=lambda x: x["id"]):
-        if r["id"] not in kept:
+        page = (r.get("homepage") or "").rstrip("/")
+        known = next((x for x in sheet["items"] if page and not x.get("repo") and not x.get("sheet_only") and x["link"].rstrip("/") == page), None)
+        if r["id"] in kept:
+            continue
+        if known:  # its website was listed while the repo was still private
+            known.update(repo=r["full_name"], id=r["id"], live=known["link"], link=r["html_url"])
+        else:
             added.append(new_row(r, {s["id"] for s in sheet["sections"]}, parent))
     if len(removed) > MAX_REMOVALS:
         print(f"::warning::{len(removed)} repos look missing. That is too many to trust, so none were removed.")

@@ -206,6 +206,14 @@
       "id": 1485664005
     },
     {
+      "title": "Prompt library",
+      "what": "Prompts and skills for your AI",
+      "sticker": "99-prompt-typewriter",
+      "section": "build",
+      "link": "https://nexlevr.github.io/Nexlevr/prompts/",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/prompts.webp"
+    },
+    {
       "repo": "Nexlevr/free-ai-agent-resources",
       "title": "Free AI tools",
       "what": "APIs and agent kits",
