@@ -1,0 +1,36 @@
+name: Update the master sheet
+
+# Finds public repos that are not in repos.json, adds them and rebuilds the page.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["repos.json", "scripts/**", ".github/workflows/sync.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: master-sheet
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - name: Find new repos and rebuild the page
+        run: python3 scripts/sync.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add repos.json profile/README.md art/cards
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "Update the master sheet"
+          git pull --rebase
+          git push

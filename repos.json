@@ -1,0 +1,636 @@
+{
+  "about": "The Nexlevr master sheet. Every public repo must be in \"items\". scripts/sync.py adds new ones by itself. The rules are in CONTRIBUTING.md.",
+  "checked": "2027-01",
+  "owners": [
+    {
+      "login": "Nexlevr",
+      "type": "org"
+    },
+    {
+      "login": "janeeshgithub",
+      "type": "user"
+    }
+  ],
+  "ignore": [
+    "Nexlevr/.github"
+  ],
+  "page": {
+    "home": "https://nexlevr.janeeshp.com",
+    "sheet": "https://nexlevr.github.io/Nexlevr/repos/",
+    "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/",
+    "intro": [
+      "Nexlevr is a digital marketing, design and AI strategy studio founded by Janeesh P.",
+      "We help businesses grow, and run a free remote internship for students."
+    ],
+    "buttons": [
+      {
+        "card": "apply",
+        "link": "https://forms.gle/HyfprducMprNCnbH9",
+        "alt": "Apply for the free internship"
+      },
+      {
+        "card": "call",
+        "link": "https://cal.com/janeesh",
+        "alt": "Book a call about a business project"
+      },
+      {
+        "card": "certificate",
+        "link": "https://nexlevr.janeeshp.com/proof",
+        "alt": "Check a certificate"
+      }
+    ],
+    "talk": [
+      "**Businesses:** [book a call](https://cal.com/janeesh), message us on [WhatsApp](https://wa.me/917603914829?text=Hi%20NexLevr) or email nexlevr@janeeshp.com",
+      "**Students:** read the [FAQ](https://nexlevr.janeeshp.com/faq) or email nexlevrverify@gmail.com",
+      "**Finished a task?** Submit it on [NexProof](https://nexproof.janeeshp.com/)",
+      "**Follow us:** [LinkedIn](https://www.linkedin.com/company/103313540/) and [Instagram](https://www.instagram.com/nexlevr/)"
+    ]
+  },
+  "sections": [
+    {
+      "id": "new",
+      "nav": "New",
+      "title": "Just added",
+      "intro": "Fresh from Nexlevr."
+    },
+    {
+      "id": "learn",
+      "nav": "Learn",
+      "title": "Learn and intern",
+      "intro": "Pick a course, build something real and show your work. School students can start with AI."
+    },
+    {
+      "id": "build",
+      "nav": "Build",
+      "title": "Build and automate",
+      "intro": "Guides and tools for people who want AI to do real work."
+    },
+    {
+      "id": "play",
+      "nav": "Play",
+      "title": "Play and create",
+      "intro": "Walk around our world, or take the robot home."
+    },
+    {
+      "id": "open-source",
+      "nav": "Open source",
+      "title": "Open-source picks",
+      "intro": "Great projects by other people that we recommend. These are copies (forks), and all credit goes to the original authors. The [Skill Stack](https://github.com/Nexlevr/Nexlevr/blob/main/SKILL-STACK.md) explains how to start with each one.",
+      "groups": [
+        {
+          "id": "students",
+          "title": "For students"
+        },
+        {
+          "id": "business",
+          "title": "For business owners"
+        },
+        {
+          "id": "automation",
+          "title": "For automation"
+        },
+        {
+          "id": "more",
+          "title": "More picks"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "repo": "Nexlevr/Internship-Task-Hub",
+      "title": "Task Hub",
+      "what": "Find your course",
+      "section": "learn",
+      "link": "https://github.com/Nexlevr/Internship-Task-Hub",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/task-hub.webp",
+      "live": "https://nexlevr.github.io/Internship-Task-Hub/",
+      "id": 1000
+    },
+    {
+      "repo": "Nexlevr/Internship-Tasks",
+      "title": "All tasks",
+      "what": "Real work, step by step",
+      "section": "learn",
+      "link": "https://github.com/Nexlevr/Internship-Tasks",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/internship-tasks.webp",
+      "id": 1001
+    },
+    {
+      "repo": "Nexlevr/NexLevr-Internship-Tasks-PDF",
+      "title": "PDF library",
+      "what": "Download or print",
+      "section": "learn",
+      "link": "https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/pdf-library.webp",
+      "id": 1002
+    },
+    {
+      "title": "School AI",
+      "what": "Guides for Class 6 to 12",
+      "section": "learn",
+      "link": "https://nexlevr.github.io/Internship-Task-Hub/#class-6-to-9",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/work-with-ai.webp"
+    },
+    {
+      "repo": "Nexlevr/AI-Digital-Marketing",
+      "title": "AI marketing",
+      "what": "Tasks with our brand art",
+      "section": "learn",
+      "link": "https://github.com/Nexlevr/AI-Digital-Marketing",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/ai-marketing.webp",
+      "id": 1003
+    },
+    {
+      "repo": "Nexlevr/Intern-Directory",
+      "title": "Intern list",
+      "what": "Every intern and their ID",
+      "section": "learn",
+      "link": "https://github.com/Nexlevr/Intern-Directory",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/intern-directory.webp",
+      "id": 1004
+    },
+    {
+      "repo": "Nexlevr/free-ai-agent-resources",
+      "title": "Free AI tools",
+      "what": "APIs and agent kits",
+      "section": "build",
+      "link": "https://github.com/Nexlevr/free-ai-agent-resources",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/free-ai-tools.webp",
+      "id": 1005
+    },
+    {
+      "repo": "Nexlevr/whatsapp-automation-resources",
+      "title": "WhatsApp",
+      "what": "Automation for small shops",
+      "section": "build",
+      "link": "https://github.com/Nexlevr/whatsapp-automation-resources",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/whatsapp-automation.webp",
+      "id": 1006
+    },
+    {
+      "title": "Skill Stack",
+      "what": "Open-source tools we love",
+      "section": "build",
+      "link": "https://github.com/Nexlevr/Nexlevr/blob/main/SKILL-STACK.md",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/skill-stack.webp"
+    },
+    {
+      "repo": "Nexlevr/Nexlevr",
+      "title": "Start here",
+      "what": "What Nexlevr does",
+      "section": "play",
+      "link": "https://github.com/Nexlevr/Nexlevr",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/start-here.webp",
+      "live": "https://nexlevr.github.io/Nexlevr/",
+      "id": 1007
+    },
+    {
+      "repo": "Nexlevr/Nexlevr-3D-Website",
+      "title": "3D website",
+      "what": "Walk through our desk",
+      "section": "play",
+      "link": "https://github.com/Nexlevr/Nexlevr-3D-Website",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/3d-website.webp",
+      "live": "https://nexlevr.github.io/Nexlevr-3D-Website/",
+      "id": 1008
+    },
+    {
+      "repo": "Nexlevr/Nexlevr-Assets",
+      "title": "Brand art",
+      "what": "Stickers, banners, colours",
+      "section": "play",
+      "link": "https://github.com/Nexlevr/Nexlevr-Assets",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/brand-art.webp",
+      "id": 1009
+    },
+    {
+      "repo": "janeeshgithub/janeeshgithub",
+      "title": "The founder",
+      "what": "Meet Janeesh Pemmasani",
+      "section": "play",
+      "link": "https://github.com/janeeshgithub",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/founder.webp",
+      "live": "https://www.janeeshp.com",
+      "id": 1010
+    },
+    {
+      "repo": "janeeshgithub/janeesh-nexlevr",
+      "title": "Janeesh in 3D",
+      "what": "The personal 3D site",
+      "section": "play",
+      "link": "https://github.com/janeeshgithub/janeesh-nexlevr",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/janeesh-3d.webp",
+      "live": "https://janeeshgithub.github.io/janeesh-nexlevr/",
+      "id": 1011
+    },
+    {
+      "repo": "Nexlevr/developer-roadmap",
+      "title": "developer-roadmap",
+      "what": "Step-by-step maps for tech careers",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/developer-roadmap",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/developer-roadmap.webp",
+      "group": "students",
+      "original": "nilbuild/developer-roadmap",
+      "licence": "custom",
+      "id": 1012
+    },
+    {
+      "repo": "Nexlevr/free-programming-books",
+      "title": "free-programming-books",
+      "what": "A huge list of free books and courses",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/free-programming-books",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/free-programming-books.webp",
+      "group": "students",
+      "original": "EbookFoundation/free-programming-books",
+      "licence": "CC-BY-4.0",
+      "id": 1013
+    },
+    {
+      "repo": "Nexlevr/generative-ai-for-beginners",
+      "title": "generative-ai-for-beginners",
+      "what": "Learn to build with generative AI",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/generative-ai-for-beginners",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/generative-ai-for-beginners.webp",
+      "group": "students",
+      "original": "microsoft/generative-ai-for-beginners",
+      "licence": "MIT",
+      "id": 1014
+    },
+    {
+      "repo": "Nexlevr/ai-agents-for-beginners",
+      "title": "ai-agents-for-beginners",
+      "what": "Learn to build AI agents",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/ai-agents-for-beginners",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/ai-agents-for-beginners.webp",
+      "group": "students",
+      "original": "microsoft/ai-agents-for-beginners",
+      "licence": "MIT",
+      "id": 1015
+    },
+    {
+      "repo": "Nexlevr/Data-Science-For-Beginners",
+      "title": "Data-Science-For-Beginners",
+      "what": "Learn data science step by step",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/Data-Science-For-Beginners",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/Data-Science-For-Beginners.webp",
+      "group": "students",
+      "original": "microsoft/Data-Science-For-Beginners",
+      "licence": "MIT",
+      "id": 1016
+    },
+    {
+      "repo": "Nexlevr/Security-101",
+      "title": "Security-101",
+      "what": "Learn the basics of cybersecurity",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/Security-101",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/Security-101.webp",
+      "group": "students",
+      "original": "microsoft/Security-101",
+      "licence": "CC0-1.0",
+      "id": 1017
+    },
+    {
+      "repo": "Nexlevr/project-based-learning",
+      "title": "project-based-learning",
+      "what": "Project tutorials, sorted by language",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/project-based-learning",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/project-based-learning.webp",
+      "group": "students",
+      "original": "practical-tutorials/project-based-learning",
+      "licence": "MIT",
+      "id": 1018
+    },
+    {
+      "repo": "Nexlevr/build-your-own-x",
+      "title": "build-your-own-x",
+      "what": "Guides to rebuilding real tech from scratch",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/build-your-own-x",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/build-your-own-x.webp",
+      "group": "students",
+      "original": "codecrafters-io/build-your-own-x",
+      "licence": "none stated",
+      "id": 1019
+    },
+    {
+      "repo": "Nexlevr/LLMs-from-scratch",
+      "title": "LLMs-from-scratch",
+      "what": "Code a ChatGPT-like model in PyTorch",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/LLMs-from-scratch",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/LLMs-from-scratch.webp",
+      "group": "students",
+      "original": "rasbt/LLMs-from-scratch",
+      "licence": "custom",
+      "id": 1020
+    },
+    {
+      "repo": "Nexlevr/system-design-primer",
+      "title": "system-design-primer",
+      "what": "How large systems are designed",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/system-design-primer",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/system-design-primer.webp",
+      "group": "students",
+      "original": "donnemartin/system-design-primer",
+      "licence": "custom",
+      "id": 1021
+    },
+    {
+      "repo": "Nexlevr/coding-interview-university",
+      "title": "coding-interview-university",
+      "what": "A full computer science study plan",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/coding-interview-university",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/coding-interview-university.webp",
+      "group": "students",
+      "original": "jwasham/coding-interview-university",
+      "licence": "CC-BY-SA-4.0",
+      "id": 1022
+    },
+    {
+      "repo": "Nexlevr/career-ops",
+      "title": "career-ops",
+      "what": "AI job search that runs on your computer",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/career-ops",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/career-ops.webp",
+      "group": "students",
+      "original": "career-ops-hq/career-ops",
+      "licence": "MIT",
+      "id": 1023
+    },
+    {
+      "repo": "Nexlevr/pm-skills",
+      "title": "pm-skills",
+      "what": "Strategy, market research and go-to-market",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/pm-skills",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/pm-skills.webp",
+      "group": "business",
+      "original": "phuryn/pm-skills",
+      "licence": "MIT",
+      "id": 1024
+    },
+    {
+      "repo": "Nexlevr/claude-skills",
+      "title": "claude-skills",
+      "what": "Ready-made skills for every team",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/claude-skills",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/claude-skills.webp",
+      "group": "business",
+      "original": "alirezarezvani/claude-skills",
+      "licence": "MIT",
+      "id": 1025
+    },
+    {
+      "repo": "Nexlevr/gstack",
+      "title": "gstack",
+      "what": "Planning, review and QA skills for shipping products",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/gstack",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/gstack.webp",
+      "group": "business",
+      "original": "garrytan/gstack",
+      "licence": "MIT",
+      "id": 1026
+    },
+    {
+      "repo": "Nexlevr/marketingskills",
+      "title": "marketingskills",
+      "what": "Copy, SEO, ads, pricing and launch skills",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/marketingskills",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/marketingskills.webp",
+      "group": "business",
+      "original": "coreyhaines31/marketingskills",
+      "licence": "MIT",
+      "id": 1027
+    },
+    {
+      "repo": "Nexlevr/agency-agents",
+      "title": "agency-agents",
+      "what": "A team of specialist AI agents",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/agency-agents",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/agency-agents.webp",
+      "group": "business",
+      "original": "msitarzewski/agency-agents",
+      "licence": "MIT",
+      "id": 1028
+    },
+    {
+      "repo": "Nexlevr/ui-ux-pro-max-skill",
+      "title": "ui-ux-pro-max-skill",
+      "what": "Design guidance for web and mobile",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/ui-ux-pro-max-skill",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/ui-ux-pro-max-skill.webp",
+      "group": "business",
+      "original": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "licence": "MIT",
+      "id": 1029
+    },
+    {
+      "repo": "Nexlevr/OpenMontage",
+      "title": "OpenMontage",
+      "what": "Make videos with AI agents, from script to render",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/OpenMontage",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/OpenMontage.webp",
+      "group": "business",
+      "original": "calesthio/OpenMontage",
+      "licence": "AGPL-3.0",
+      "id": 1030
+    },
+    {
+      "repo": "Nexlevr/postiz-app",
+      "title": "postiz-app",
+      "what": "A social media scheduler",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/postiz-app",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/postiz-app.webp",
+      "group": "business",
+      "original": "gitroomhq/postiz-app",
+      "licence": "AGPL-3.0",
+      "id": 1031
+    },
+    {
+      "repo": "Nexlevr/twenty",
+      "title": "twenty",
+      "what": "An open alternative to Salesforce",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/twenty",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/twenty.webp",
+      "group": "business",
+      "original": "twentyhq/twenty",
+      "licence": "custom",
+      "id": 1032
+    },
+    {
+      "repo": "Nexlevr/knowledge-work-plugins",
+      "title": "knowledge-work-plugins",
+      "what": "Plugins for everyday office work",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/knowledge-work-plugins",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/knowledge-work-plugins.webp",
+      "group": "business",
+      "original": "anthropics/knowledge-work-plugins",
+      "licence": "Apache-2.0",
+      "id": 1033
+    },
+    {
+      "repo": "Nexlevr/awesome-selfhosted",
+      "title": "awesome-selfhosted",
+      "what": "Free software you can host yourself",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/awesome-selfhosted",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/awesome-selfhosted.webp",
+      "group": "business",
+      "original": "awesome-selfhosted/awesome-selfhosted",
+      "licence": "custom",
+      "id": 1034
+    },
+    {
+      "repo": "Nexlevr/n8n",
+      "title": "n8n",
+      "what": "Connect your apps and automate work",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/n8n",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/n8n.webp",
+      "group": "automation",
+      "original": "n8n-io/n8n",
+      "licence": "custom",
+      "id": 1035
+    },
+    {
+      "repo": "Nexlevr/awesome-n8n-templates",
+      "title": "awesome-n8n-templates",
+      "what": "Ready-made n8n workflows",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/awesome-n8n-templates",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/awesome-n8n-templates.webp",
+      "group": "automation",
+      "original": "enescingoz/awesome-n8n-templates",
+      "licence": "custom",
+      "id": 1036
+    },
+    {
+      "repo": "Nexlevr/n8n-mcp",
+      "title": "n8n-mcp",
+      "what": "Lets AI assistants build and test n8n workflows",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/n8n-mcp",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/n8n-mcp.webp",
+      "group": "automation",
+      "original": "czlonkowski/n8n-mcp",
+      "licence": "MIT",
+      "id": 1037
+    },
+    {
+      "repo": "Nexlevr/n8n-skills",
+      "title": "n8n-skills",
+      "what": "Teaches Claude Code to build n8n workflows well",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/n8n-skills",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/n8n-skills.webp",
+      "group": "automation",
+      "original": "czlonkowski/n8n-skills",
+      "licence": "MIT",
+      "id": 1038
+    },
+    {
+      "repo": "Nexlevr/self-hosted-ai-starter-kit",
+      "title": "self-hosted-ai-starter-kit",
+      "what": "n8n plus AI tools on your own machine",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/self-hosted-ai-starter-kit",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/self-hosted-ai-starter-kit.webp",
+      "group": "automation",
+      "original": "n8n-io/self-hosted-ai-starter-kit",
+      "licence": "Apache-2.0",
+      "id": 1039
+    },
+    {
+      "repo": "Nexlevr/activepieces",
+      "title": "activepieces",
+      "what": "A no-code automation platform, similar to Zapier",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/activepieces",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/activepieces.webp",
+      "group": "automation",
+      "original": "activepieces/activepieces",
+      "licence": "custom",
+      "id": 1040
+    },
+    {
+      "repo": "Nexlevr/dify",
+      "title": "dify",
+      "what": "A workspace for building AI agents and workflows",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/dify",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/dify.webp",
+      "group": "automation",
+      "original": "langgenius/dify",
+      "licence": "custom",
+      "id": 1041
+    },
+    {
+      "repo": "Nexlevr/firecrawl",
+      "title": "firecrawl",
+      "what": "Gives AI agents clean data from the web",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/firecrawl",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/firecrawl.webp",
+      "group": "automation",
+      "original": "firecrawl/firecrawl",
+      "licence": "AGPL-3.0",
+      "id": 1042
+    },
+    {
+      "repo": "Nexlevr/awesome-llm-apps",
+      "title": "awesome-llm-apps",
+      "what": "AI agent and RAG apps to learn from",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/awesome-llm-apps",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/awesome-llm-apps.webp",
+      "group": "automation",
+      "original": "Shubhamsaboo/awesome-llm-apps",
+      "licence": "Apache-2.0",
+      "id": 1043
+    },
+    {
+      "repo": "Nexlevr/transformer-explainer",
+      "title": "transformer-explainer",
+      "what": "See how an LLM works, live in your browser",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/transformer-explainer",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/transformer-explainer.webp",
+      "group": "students",
+      "original": "poloclub/transformer-explainer",
+      "licence": "see the repo",
+      "id": 1044
+    },
+    {
+      "repo": "Nexlevr/skills",
+      "title": "skills",
+      "what": "Anthropic's agent skills",
+      "section": "open-source",
+      "link": "https://github.com/Nexlevr/skills",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/picks/skills.webp",
+      "group": "business",
+      "original": "anthropics/skills",
+      "licence": "see the repo",
+      "id": 1045
+    }
+  ]
+}
