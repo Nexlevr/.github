@@ -210,8 +210,11 @@
       "what": "Prompts and skills for your AI",
       "sticker": "99-prompt-typewriter",
       "section": "build",
-      "link": "https://nexlevr.github.io/Nexlevr/prompts/",
-      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/prompts.webp"
+      "link": "https://github.com/Nexlevr/Nexlevr-Prompts",
+      "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/prompts.webp",
+      "repo": "Nexlevr/Nexlevr-Prompts",
+      "id": 1522151448,
+      "live": "https://nexlevr.github.io/Nexlevr/prompts/"
     },
     {
       "repo": "Nexlevr/free-ai-agent-resources",

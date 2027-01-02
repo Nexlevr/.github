@@ -43,11 +43,13 @@ Things we built that are running right now. Open them and press every button.
 Guides and tools for businesses that want AI to do real work.
 
 <p align="center">
-<a href="https://nexlevr.github.io/Nexlevr/prompts/"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/prompts.webp" width="270" alt="Prompt library: Prompts and skills for your AI"></a>
+<a href="https://github.com/Nexlevr/Nexlevr-Prompts"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/prompts.webp" width="270" alt="Prompt library: Prompts and skills for your AI"></a>
 <a href="https://github.com/Nexlevr/free-ai-agent-resources"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/free-ai-tools.webp" width="270" alt="Free AI tools: APIs and agent kits"></a>
 <a href="https://github.com/Nexlevr/whatsapp-automation-resources"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/whatsapp-automation.webp" width="270" alt="WhatsApp: Automation for small shops"></a>
 <a href="https://github.com/Nexlevr/Nexlevr/blob/main/SKILL-STACK.md"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/skill-stack.webp" width="270" alt="Skill Stack: Open-source tools we love"></a>
 </p>
+
+<p align="center"><strong>Try it live:</strong> <a href="https://nexlevr.github.io/Nexlevr/prompts/">Prompt library</a></p>
 
 <a name="open-source"></a>
 
