@@ -12,7 +12,7 @@
    <p align="center"><a href="https://github.com/Nexlevr"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-all.webp" alt="See every Nexlevr repo" width="100%"></a></p>
    ```
 
-That's all. The master sheet checks for new repos every hour, adds them and draws a card.
+That's all. The master sheet checks for new repos every hour, adds them, and gives each one a sticker and a card.
 
 ## To add it right away, or change its card
 
@@ -25,6 +25,7 @@ Edit [repos.json](https://github.com/Nexlevr/.github/blob/main/repos.json), the 
 | `section` | `learn`, `build`, `play`, `open-source` or `new` |
 | `link` | The repo's address |
 | `live` | The live site, if there is one |
+| `sticker` | The repo's sticker on the hosted page. Use a name from [Nexlevr-Assets/stickers](https://github.com/Nexlevr/Nexlevr-Assets/tree/main/stickers), without `.webp`. A new repo gets one by itself |
 | `art` | A card picture. Leave the one that was made for you, or use your own |
 
 Save it and the page rebuilds itself. You can also [run the update by hand](https://github.com/Nexlevr/.github/actions/workflows/sync.yml).

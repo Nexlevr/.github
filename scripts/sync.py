@@ -2,7 +2,7 @@
 """Keep the Nexlevr master sheet complete.
 
 repos.json is the master sheet. This script finds public repos that are not in it,
-adds them, draws a card for each, and rebuilds profile/README.md from the sheet.
+adds them, gives each one a sticker and a card, and rebuilds profile/README.md from the sheet.
 
   python3 scripts/sync.py            find new repos, then rebuild the page
   python3 scripts/sync.py --check    change nothing; exit 1 if a repo is missing
@@ -72,6 +72,14 @@ def new_row(r, sections, parent):
     return row
 
 
+def give_stickers(sheet):
+    """Every repo gets its own sticker on the hosted page. New ones take the next unused sticker from the list."""
+    used = {x.get("sticker") for x in sheet["items"]}
+    spare = [s for s in sheet["stickers"] if s not in used] or sheet["stickers"]
+    for n, row in enumerate(x for x in sheet["items"] if not x.get("sticker")):
+        row["sticker"] = spare[n % len(spare)]
+
+
 def update(sheet, live, parent):
     ignore = {x.lower() for x in sheet["ignore"]}
     live = [r for r in live if r["full_name"].lower() not in ignore]
@@ -94,6 +102,7 @@ def update(sheet, live, parent):
         print(f"::warning::{len(removed)} repos look missing. That is too many to trust, so none were removed.")
         removed = []
     sheet["items"] = [x for x in sheet["items"] if x not in removed] + added
+    give_stickers(sheet)
     sheet["checked"] = datetime.date.today().strftime("%Y-%m")
     return added, removed
 
