@@ -105,7 +105,7 @@
       "link": "https://github.com/Nexlevr/Internship-Task-Hub",
       "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/task-hub.webp",
       "live": "https://nexlevr.github.io/Internship-Task-Hub/",
-      "id": 1000
+      "id": 1517738335
     },
     {
       "repo": "Nexlevr/Internship-Tasks",
@@ -114,7 +114,7 @@
       "section": "learn",
       "link": "https://github.com/Nexlevr/Internship-Tasks",
       "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/internship-tasks.webp",
-      "id": 1001
+      "id": 1484516549
     },
     {
       "repo": "Nexlevr/NexLevr-Internship-Tasks-PDF",
@@ -123,7 +123,7 @@
       "section": "learn",
       "link": "https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF",
       "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/pdf-library.webp",
-      "id": 1002
+      "id": 1503112530
     },
     {
       "title": "School AI",
@@ -139,7 +139,7 @@
       "section": "learn",
       "link": "https://github.com/Nexlevr/AI-Digital-Marketing",
       "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/ai-marketing.webp",
-      "id": 1003
+      "id": 1490146475
     },
     {
       "repo": "Nexlevr/Intern-Directory",
@@ -148,7 +148,7 @@
       "section": "learn",
       "link": "https://github.com/Nexlevr/Intern-Directory",
       "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/intern-directory.webp",
-      "id": 1004
+      "id": 1485664005
     },
     {
       "repo": "Nexlevr/free-ai-agent-resources",
@@ -157,7 +157,7 @@
       "section": "build",
       "link": "https://github.com/Nexlevr/free-ai-agent-resources",
       "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/free-ai-tools.webp",
-      "id": 1005
+      "id": 1520961590
     },
     {
       "repo": "Nexlevr/whatsapp-automation-resources",
@@ -166,7 +166,7 @@
       "section": "build",
       "link": "https://github.com/Nexlevr/whatsapp-automation-resources",
       "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/whatsapp-automation.webp",
-      "id": 1006
+      "id": 1520963123
     },
     {
       "title": "Skill Stack",
@@ -183,7 +183,7 @@
       "link": "https://github.com/Nexlevr/Nexlevr",
       "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/start-here.webp",
       "live": "https://nexlevr.github.io/Nexlevr/",
-      "id": 1007
+      "id": 1484329546
     },
     {
       "repo": "Nexlevr/Nexlevr-3D-Website",
@@ -193,7 +193,7 @@
       "link": "https://github.com/Nexlevr/Nexlevr-3D-Website",
       "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/3d-website.webp",
       "live": "https://nexlevr.github.io/Nexlevr-3D-Website/",
-      "id": 1008
+      "id": 1515052205
     },
     {
       "repo": "Nexlevr/Nexlevr-Assets",
@@ -202,7 +202,7 @@
       "section": "play",
       "link": "https://github.com/Nexlevr/Nexlevr-Assets",
       "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/brand-art.webp",
-      "id": 1009
+      "id": 1484330266
     },
     {
       "repo": "janeeshgithub/janeeshgithub",
@@ -212,7 +212,7 @@
       "link": "https://github.com/janeeshgithub",
       "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/founder.webp",
       "live": "https://www.janeeshp.com",
-      "id": 1010
+      "id": 1513102096
     },
     {
       "repo": "janeeshgithub/janeesh-nexlevr",
@@ -222,7 +222,7 @@
       "link": "https://github.com/janeeshgithub/janeesh-nexlevr",
       "art": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/janeesh-3d.webp",
       "live": "https://janeeshgithub.github.io/janeesh-nexlevr/",
-      "id": 1011
+      "id": 1515085191
     },
     {
       "repo": "Nexlevr/developer-roadmap",
@@ -234,7 +234,7 @@
       "group": "students",
       "original": "nilbuild/developer-roadmap",
       "licence": "custom",
-      "id": 1012
+      "id": 1514798384
     },
     {
       "repo": "Nexlevr/free-programming-books",
@@ -246,7 +246,7 @@
       "group": "students",
       "original": "EbookFoundation/free-programming-books",
       "licence": "CC-BY-4.0",
-      "id": 1013
+      "id": 1514798937
     },
     {
       "repo": "Nexlevr/generative-ai-for-beginners",
@@ -258,7 +258,7 @@
       "group": "students",
       "original": "microsoft/generative-ai-for-beginners",
       "licence": "MIT",
-      "id": 1014
+      "id": 1514786573
     },
     {
       "repo": "Nexlevr/ai-agents-for-beginners",
@@ -270,7 +270,7 @@
       "group": "students",
       "original": "microsoft/ai-agents-for-beginners",
       "licence": "MIT",
-      "id": 1015
+      "id": 1514786060
     },
     {
       "repo": "Nexlevr/Data-Science-For-Beginners",
@@ -282,7 +282,7 @@
       "group": "students",
       "original": "microsoft/Data-Science-For-Beginners",
       "licence": "MIT",
-      "id": 1016
+      "id": 1514787073
     },
     {
       "repo": "Nexlevr/Security-101",
@@ -294,7 +294,7 @@
       "group": "students",
       "original": "microsoft/Security-101",
       "licence": "CC0-1.0",
-      "id": 1017
+      "id": 1514787571
     },
     {
       "repo": "Nexlevr/project-based-learning",
@@ -306,7 +306,7 @@
       "group": "students",
       "original": "practical-tutorials/project-based-learning",
       "licence": "MIT",
-      "id": 1018
+      "id": 1514787957
     },
     {
       "repo": "Nexlevr/build-your-own-x",
@@ -318,7 +318,7 @@
       "group": "students",
       "original": "codecrafters-io/build-your-own-x",
       "licence": "none stated",
-      "id": 1019
+      "id": 1514798088
     },
     {
       "repo": "Nexlevr/LLMs-from-scratch",
@@ -330,7 +330,7 @@
       "group": "students",
       "original": "rasbt/LLMs-from-scratch",
       "licence": "custom",
-      "id": 1020
+      "id": 1514799678
     },
     {
       "repo": "Nexlevr/system-design-primer",
@@ -342,7 +342,7 @@
       "group": "students",
       "original": "donnemartin/system-design-primer",
       "licence": "custom",
-      "id": 1021
+      "id": 1514799189
     },
     {
       "repo": "Nexlevr/coding-interview-university",
@@ -354,7 +354,7 @@
       "group": "students",
       "original": "jwasham/coding-interview-university",
       "licence": "CC-BY-SA-4.0",
-      "id": 1022
+      "id": 1514799449
     },
     {
       "repo": "Nexlevr/career-ops",
@@ -366,7 +366,7 @@
       "group": "students",
       "original": "career-ops-hq/career-ops",
       "licence": "MIT",
-      "id": 1023
+      "id": 1514788490
     },
     {
       "repo": "Nexlevr/pm-skills",
@@ -378,7 +378,7 @@
       "group": "business",
       "original": "phuryn/pm-skills",
       "licence": "MIT",
-      "id": 1024
+      "id": 1514784346
     },
     {
       "repo": "Nexlevr/claude-skills",
@@ -390,7 +390,7 @@
       "group": "business",
       "original": "alirezarezvani/claude-skills",
       "licence": "MIT",
-      "id": 1025
+      "id": 1514789856
     },
     {
       "repo": "Nexlevr/gstack",
@@ -402,7 +402,7 @@
       "group": "business",
       "original": "garrytan/gstack",
       "licence": "MIT",
-      "id": 1026
+      "id": 1514802010
     },
     {
       "repo": "Nexlevr/marketingskills",
@@ -414,7 +414,7 @@
       "group": "business",
       "original": "coreyhaines31/marketingskills",
       "licence": "MIT",
-      "id": 1027
+      "id": 1514783972
     },
     {
       "repo": "Nexlevr/agency-agents",
@@ -426,7 +426,7 @@
       "group": "business",
       "original": "msitarzewski/agency-agents",
       "licence": "MIT",
-      "id": 1028
+      "id": 1514800236
     },
     {
       "repo": "Nexlevr/ui-ux-pro-max-skill",
@@ -438,7 +438,7 @@
       "group": "business",
       "original": "nextlevelbuilder/ui-ux-pro-max-skill",
       "licence": "MIT",
-      "id": 1029
+      "id": 1514784964
     },
     {
       "repo": "Nexlevr/OpenMontage",
@@ -450,7 +450,7 @@
       "group": "business",
       "original": "calesthio/OpenMontage",
       "licence": "AGPL-3.0",
-      "id": 1030
+      "id": 1514801737
     },
     {
       "repo": "Nexlevr/postiz-app",
@@ -462,7 +462,7 @@
       "group": "business",
       "original": "gitroomhq/postiz-app",
       "licence": "AGPL-3.0",
-      "id": 1031
+      "id": 1514800722
     },
     {
       "repo": "Nexlevr/twenty",
@@ -474,7 +474,7 @@
       "group": "business",
       "original": "twentyhq/twenty",
       "licence": "custom",
-      "id": 1032
+      "id": 1514800492
     },
     {
       "repo": "Nexlevr/knowledge-work-plugins",
@@ -486,7 +486,7 @@
       "group": "business",
       "original": "anthropics/knowledge-work-plugins",
       "licence": "Apache-2.0",
-      "id": 1033
+      "id": 1514784642
     },
     {
       "repo": "Nexlevr/awesome-selfhosted",
@@ -498,7 +498,7 @@
       "group": "business",
       "original": "awesome-selfhosted/awesome-selfhosted",
       "licence": "custom",
-      "id": 1034
+      "id": 1514800984
     },
     {
       "repo": "Nexlevr/n8n",
@@ -510,7 +510,7 @@
       "group": "automation",
       "original": "n8n-io/n8n",
       "licence": "custom",
-      "id": 1035
+      "id": 1514802260
     },
     {
       "repo": "Nexlevr/awesome-n8n-templates",
@@ -522,7 +522,7 @@
       "group": "automation",
       "original": "enescingoz/awesome-n8n-templates",
       "licence": "custom",
-      "id": 1036
+      "id": 1514803023
     },
     {
       "repo": "Nexlevr/n8n-mcp",
@@ -534,7 +534,7 @@
       "group": "automation",
       "original": "czlonkowski/n8n-mcp",
       "licence": "MIT",
-      "id": 1037
+      "id": 1514788806
     },
     {
       "repo": "Nexlevr/n8n-skills",
@@ -546,7 +546,7 @@
       "group": "automation",
       "original": "czlonkowski/n8n-skills",
       "licence": "MIT",
-      "id": 1038
+      "id": 1514789165
     },
     {
       "repo": "Nexlevr/self-hosted-ai-starter-kit",
@@ -558,7 +558,7 @@
       "group": "automation",
       "original": "n8n-io/self-hosted-ai-starter-kit",
       "licence": "Apache-2.0",
-      "id": 1039
+      "id": 1514785306
     },
     {
       "repo": "Nexlevr/activepieces",
@@ -570,7 +570,7 @@
       "group": "automation",
       "original": "activepieces/activepieces",
       "licence": "custom",
-      "id": 1040
+      "id": 1514789499
     },
     {
       "repo": "Nexlevr/dify",
@@ -582,7 +582,7 @@
       "group": "automation",
       "original": "langgenius/dify",
       "licence": "custom",
-      "id": 1041
+      "id": 1514802514
     },
     {
       "repo": "Nexlevr/firecrawl",
@@ -594,7 +594,7 @@
       "group": "automation",
       "original": "firecrawl/firecrawl",
       "licence": "AGPL-3.0",
-      "id": 1042
+      "id": 1514802765
     },
     {
       "repo": "Nexlevr/awesome-llm-apps",
@@ -606,7 +606,7 @@
       "group": "automation",
       "original": "Shubhamsaboo/awesome-llm-apps",
       "licence": "Apache-2.0",
-      "id": 1043
+      "id": 1514785637
     },
     {
       "repo": "Nexlevr/transformer-explainer",
@@ -618,7 +618,7 @@
       "group": "students",
       "original": "poloclub/transformer-explainer",
       "licence": "see the repo",
-      "id": 1044
+      "id": 1487876403
     },
     {
       "repo": "Nexlevr/skills",
@@ -630,7 +630,7 @@
       "group": "business",
       "original": "anthropics/skills",
       "licence": "see the repo",
-      "id": 1045
+      "id": 1487529460
     }
   ]
 }
